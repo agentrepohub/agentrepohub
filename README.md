@@ -1,16 +1,22 @@
-## Hi there 👋
+# AgentRepoHub
 
-<!--
-**agentrepohub/agentrepohub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Beginner-safe, verified guides to AI agent skills & repos for **Claude Code**, **Codex** and **Antigravity**.
 
-Here are some ideas to get you started:
+Installing an AI agent repo shouldn't feel like a gamble. Every guide we publish answers:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ✅ What does it actually do?
+- ✅ How do you install it, step by step?
+- ✅ What does it really cost (including API charges)?
+- ✅ What permissions does it need?
+- ✅ Is it safe for your account and your data?
+
+## Start here
+
+- 🌐 **Website:** [agentrepohub.com](https://agentrepohub.com) — 53 guides live
+- 📚 **Guide index:** [verified-ai-agent-guides](https://github.com/agentrepohub/verified-ai-agent-guides)
+- 🛡️ **Safety first:** [How to Check If AI Agent Skills Are Safe to Install](https://agentrepohub.com/ai-skills-safety-check-before-install/)
+- 🐦 **X:** [@agentrepohub](https://x.com/agentrepohub)
+
+## Submit a repo
+
+Found a skill or repo we should review? Open an issue in the guide index repo or submit it at [agentrepohub.com](https://agentrepohub.com).
